@@ -33,6 +33,15 @@ To use the Ghostty config, add the following line to `HOME/Library/Application S
 config-file = /absolute/path/to/.dotfiles/.config/ghostty/config.ghostty`
 ```
 
+#### Herdr
+
+On a new machine, link the shared config into `~/.config/herdr`, using the actual path to your checkout or submodule.
+
+```sh
+mkdir -p "$HOME/.config/herdr"
+ln -s "/absolute/path/to/.dotfiles/.config/herdr/config.toml" "$HOME/.config/herdr/config.toml"
+```
+
 #### git
 
 Functions and aliases are held in the [`git`](./git/) subdirectory.
