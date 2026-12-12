@@ -1,0 +1,8 @@
+# Styling
+window-padding-x = 6
+window-padding-y = 4
+mouse-hide-while-typing = true
+theme = TokyoNight Storm
+background = 202435
+## Disable ligatures
+font-feature = -calt, -liga, -dlig

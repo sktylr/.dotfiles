@@ -25,6 +25,14 @@ Install Neovim on macOS with `brew install neovim`. Create
 source path/to/.dotfiles/.config/nvim/init.vim
 ```
 
+#### Ghostty
+
+To use the Ghostty config, add the following line to `HOME/Library/Application Support/com.mitchellh.ghostty/config.ghostty`, or wherever your system Ghostty config lives
+
+```ini
+config-file = /absolute/path/to/.dotfiles/.config/ghostty/config.ghostty`
+```
+
 #### git
 
 Functions and aliases are held in the [`git`](./git/) subdirectory.
